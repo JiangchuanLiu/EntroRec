@@ -1,0 +1,15 @@
+{
+  "model_path": "",
+  "train_file": "./data/Amazon/train/Industrial_and_Scientific_5_1996-10-2018-11.csv",
+  "eval_file": "./data/Amazon/valid/Industrial_and_Scientific_5_1996-10-2018-11.csv",
+  "info_file": "./data/Amazon/info/Industrial_and_Scientific_5_1996-10-2018-11.txt",
+  "category": "Industrial_and_Scientific",
+  "reward_type": "ranking",
+  "sample_train": false,
+  "mask_all_zero": false,
+  "dynamic_sampling": false,
+  "beam_search": true,
+  "add_gt": false,
+  "dapo": false,
+  "gspo": false
+}
